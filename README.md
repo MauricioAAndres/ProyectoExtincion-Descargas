@@ -18,7 +18,7 @@ Para jugar con otros, todas las computadoras tienen que usar la misma versión y
 - Comercio en serio: precios que cambian, trueque, mercaderes con carro y un puesto propio.
 - Mucho más para construir: rejas, portones, trampas, muros reforzados, y pisos y paredes para elegir.
 - Partidas entre amigos con sala: cada uno crea su personaje y elige si vivir en la misma casa o en otra.
-- Partidas más largas: la comida se echa a perder y siempre queda algo por hacer.
+- Partidas más largas: la comida se echa a perder y cada invierno es más duro que el anterior.
 - Un mundo con más vida, con cosas que pasan alrededor, y animaciones nuevas.
 
 ## Versión anterior (25 de diciembre de 2026, mañana)
