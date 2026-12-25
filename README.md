@@ -17,7 +17,7 @@ Para jugar con otros, todas las computadoras tienen que usar la misma versión y
 - La ciudad bajo tierra: cloacas, subte y cuartos cerrados.
 - Comercio en serio: precios que cambian, trueque, mercaderes con carro y un puesto propio.
 - Mucho más para construir: rejas, portones, trampas, muros reforzados, y pisos y paredes para elegir.
-- Partidas entre amigos con sala: cada uno crea su personaje y elige si vivir en la misma casa o en otra.
+- Partidas entre amigos con sala: cada uno crea su personaje, y quien la abre elige si viven en la misma casa o cada uno en la suya.
 - Partidas más largas: la comida se echa a perder y cada invierno es más duro que el anterior.
 - Un mundo con más vida, con cosas que pasan alrededor, y animaciones nuevas.
 
