@@ -10,7 +10,16 @@ Versión de prueba para Windows (64 bits).
 
 Para jugar con otros, todas las computadoras tienen que usar la misma versión y estar en la misma red. Desde el menú, «Jugar con otros».
 
-## Lo nuevo en esta versión (25 de diciembre de 2026, noche)
+## Lo nuevo en esta versión (25 de diciembre de 2026, segunda de la noche)
+
+- Armas nuevas: machete, hacha, bomba molotov y escopeta.
+- Munición casera: pólvora, cartuchos y balas, y un banco de municiones para hacer más y más rápido.
+- Herramientas que aceleran el trabajo: hacha, martillo, barreta y azada. Las agarran solos.
+- Defensas: atalayas, empalizadas con portón, bolsas de arena, troneras, reflectores y torretas.
+- Fuertes enteros con un clic. Antes de confirmar se ve cómo quedan y cuánto cuestan.
+- El primer invierno se gana planeando: puesto de pesca en el río (también con un agujero en el hielo), frutos y hongos, más caza, conservas y raciones, y un panel con los días de comida.
+
+## Versión anterior (25 de diciembre de 2026, noche)
 
 - Avisos fijos arriba a la derecha con lo que falta. Un clic lleva al lugar o abre el panel.
 - Mensajes con color según su importancia, y todos guardados en Avisos (F8).
