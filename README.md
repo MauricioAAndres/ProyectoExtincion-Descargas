@@ -10,9 +10,17 @@ Versión de prueba para Windows (64 bits).
 
 Para jugar con otros, todas las computadoras tienen que usar la misma versión y estar en la misma red. Desde el menú, «Jugar con otros».
 
-## Lo nuevo en esta versión (25 de diciembre de 2026, tarde)
+## Lo nuevo en esta versión (25 de diciembre de 2026, noche)
 
-- Imagen de cine: relieve en los materiales, reflejos en el río y los charcos, niebla con volumen, rayos de sol y halos en las farolas. Si va lento, bajá los gráficos a Media o Baja en Opciones.
+- Avisos fijos arriba a la derecha con lo que falta. Un clic lleva al lugar o abre el panel.
+- Mensajes con color según su importancia, y todos guardados en Avisos (F8).
+- La guía enseña a prender el generador y ya no tapa la casa.
+- Los gráficos se eligen solos según la computadora y bajan si el juego anda lento. Se cambian en Opciones.
+- Sin comida se aguanta más, los saqueadores tardan más en venir a exigir cosas, y sin ducha se lavan con un balde.
+
+## Versión anterior (25 de diciembre de 2026, tarde)
+
+- Imagen de cine: relieve en los materiales, reflejos en el río y los charcos, niebla con volumen, rayos de sol y halos en las farolas.
 - Una ciudad casi el doble de grande, y se puede empezar en la ciudad, en el campo, junto a una laguna o en un bosque.
 - La ciudad bajo tierra: cloacas, subte y cuartos cerrados.
 - Comercio en serio: precios que cambian, trueque, mercaderes con carro y un puesto propio.
