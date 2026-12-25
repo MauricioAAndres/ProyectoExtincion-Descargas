@@ -2,7 +2,7 @@
 
 Versión de prueba para Windows (64 bits).
 
-**[Descargar el juego (41 MB)](https://github.com/MauricioAAndres/ProyectoExtincion-Descargas/raw/main/ProyectoExtincion-Windows.zip)**
+**[Descargar el juego (42 MB)](https://github.com/MauricioAAndres/ProyectoExtincion-Descargas/raw/main/ProyectoExtincion-Windows.zip)**
 
 1. Extraé el .zip entero (clic derecho, «Extraer todo»).
 2. Entrá a la carpeta `ProyectoExtincion` y abrí `ProyectoExtincion.exe`. No hay que instalar nada.
@@ -10,7 +10,18 @@ Versión de prueba para Windows (64 bits).
 
 Para jugar con otros, todas las computadoras tienen que usar la misma versión y estar en la misma red. Desde el menú, «Jugar con otros».
 
-## Lo nuevo en esta versión (25 de diciembre de 2026)
+## Lo nuevo en esta versión (25 de diciembre de 2026, tarde)
+
+- Imagen de cine: relieve en los materiales, reflejos en el río y los charcos, niebla con volumen, rayos de sol y halos en las farolas. Si va lento, bajá los gráficos a Media o Baja en Opciones.
+- Una ciudad casi el doble de grande, y se puede empezar en la ciudad, en el campo, junto a una laguna o en un bosque.
+- La ciudad bajo tierra: cloacas, subte y cuartos cerrados.
+- Comercio en serio: precios que cambian, trueque, mercaderes con carro y un puesto propio.
+- Mucho más para construir: rejas, portones, trampas, muros reforzados, y pisos y paredes para elegir.
+- Partidas entre amigos con sala: cada uno crea su personaje y elige si vivir en la misma casa o en otra.
+- Partidas más largas: la comida se echa a perder y siempre queda algo por hacer.
+- Un mundo con más vida, con cosas que pasan alrededor, y animaciones nuevas.
+
+## Versión anterior (25 de diciembre de 2026, mañana)
 
 - Mejores gráficos, con más detalle en casas, calles, agua y noche.
 - Familias y chicos: bebés, adopciones, amistades y crecer hasta sumarse al grupo (F7).
@@ -21,7 +32,7 @@ Para jugar con otros, todas las computadoras tienen que usar la misma versión y
 - Un segundo refugio que mejora con el tiempo.
 - Casas más vividas, con fotos, platos, ropa tendida y marcas de lo que pasó.
 
-## Versión anterior (24 de diciembre de 2026)
+## Primera versión (24 de diciembre de 2026)
 
 - Dificultad a elección: fácil, normal, difícil o brutal.
 - Comunidades nuevas, alianzas y guerras.
