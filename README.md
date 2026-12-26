@@ -10,7 +10,16 @@ Versión de prueba para Windows (64 bits).
 
 Para jugar con otros, todas las computadoras tienen que usar la misma versión y estar en la misma red. Desde el menú, «Jugar con otros».
 
-## Lo nuevo en esta versión (25 de diciembre de 2026, tercera de la noche)
+## Lo nuevo en esta versión (26 de diciembre de 2026)
+
+- Una mesa para cada oficio: herramientas, armas, costura y armaduras. Lo que se hace en la suya sale más rápido.
+- Cuatro mesas avanzadas, que primero hay que investigar.
+- Doce cosas nuevas: taladro, amoladora, motoazada, maletín de médico, espada, arco compuesto, subfusil, campera térmica, mochila de montaña, pantalón de combate, casco táctico y rodilleras con placas.
+- Una primera semana tranquila: hasta el día 8 no ataca nadie, salvo en Difícil y Brutal. Mientras tanto el barrio se vacía, con autos cargados y vecinos que se van a pie.
+- Garages, con el auto adentro. Desde el día 5 aparecen autos abandonados en la calle.
+- Las partidas de la versión anterior se pueden seguir jugando, con las mesas nuevas. Los garages y la semana tranquila aparecen en partidas nuevas.
+
+## Versión anterior (25 de diciembre de 2026, tercera de la noche)
 
 - Inventario (I): cada uno se ve de cuerpo entero, con lo que lleva puesto y dónde está herido. Ropa, armadura, escudo, gorra del oficio y bolsillos.
 - La ropa abriga, frena golpes, cortes o balas, se gasta y se remienda. También se rompe para sacar tela y vendar mejor.
