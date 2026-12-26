@@ -10,7 +10,17 @@ Versión de prueba para Windows (64 bits).
 
 Para jugar con otros, todas las computadoras tienen que usar la misma versión y estar en la misma red. Desde el menú, «Jugar con otros».
 
-## Lo nuevo en esta versión (25 de diciembre de 2026, segunda de la noche)
+## Lo nuevo en esta versión (25 de diciembre de 2026, tercera de la noche)
+
+- Inventario (I): cada uno se ve de cuerpo entero, con lo que lleva puesto y dónde está herido. Ropa, armadura, escudo, gorra del oficio y bolsillos.
+- La ropa abriga, frena golpes, cortes o balas, se gasta y se remienda. También se rompe para sacar tela y vendar mejor.
+- Caras que cambian según cómo está cada uno: feliz, triste, con hambre, con sueño, golpeado, enfermo.
+- Asedios: las bandas espían la casa, buscan el lado flojo, traen escaleras y antorchas o acampan afuera. Las manda alguien con nombre, que puede volver.
+- Personajes con metas, secretos y rivalidades. Algunos se van y vuelven meses después.
+- La sangre queda hasta que alguien la limpia, y las heridas dejan rastro. En Opciones: Gore, Sangre o Desactivado.
+- Las partidas de la versión anterior se pueden seguir jugando.
+
+## Versión anterior (25 de diciembre de 2026, segunda de la noche)
 
 - Armas nuevas: machete, hacha, bomba molotov y escopeta.
 - Munición casera: pólvora, cartuchos y balas, y un banco de municiones para hacer más y más rápido.
