@@ -10,7 +10,22 @@ Versión de prueba para Windows (64 bits).
 
 Para jugar con otros, todas las computadoras tienen que usar la misma versión y estar en la misma red. Desde el menú, «Jugar con otros».
 
-## Lo nuevo en esta versión (26 de diciembre de 2026)
+## Lo nuevo en esta versión (26 de diciembre de 2026, tarde)
+
+- La calle del primer día está limpia. La basura, la madera y la chatarra aparecen de a poco, entre el día 2 y el 10.
+- Cuando pasa un auto toca bocina y la gente se corre.
+- Los saqueadores heridos rengean, dejan rastro y se pueden alcanzar. Con muy poca salud se desmayan.
+- A quien queda en el suelo se le puede revisar, curar y soltar, mantener prisionero o rematar.
+- Un líder para la casa: con respeto, los demás se calman y rinden más.
+- Manejar por el barrio: subirse al auto o a la moto, cargar cosas, atropellar lo que haya adelante y volver a descargar.
+- Orden en la casa: depósitos en el piso y cajones que se apilan.
+- La gran horda: en Zombis, desde el día 18, se anuncia varios días antes y llega en tres oleadas.
+- En silencio total, los zombis ya no intentan entrar. Un silencio muy largo estresa a la gente.
+- Las bolsas de arena y el alambre de púas se unen en las esquinas.
+- El panel de arriba es más chico, y el cartel de acciones queda quieto aunque la persona camine.
+- Las partidas de la versión anterior se pueden seguir jugando. La calle limpia aparece en partidas nuevas.
+
+## Versión anterior (26 de diciembre de 2026, madrugada)
 
 - Una mesa para cada oficio: herramientas, armas, costura y armaduras. Lo que se hace en la suya sale más rápido.
 - Cuatro mesas avanzadas, que primero hay que investigar.
